@@ -4,7 +4,9 @@
     "_name": "HelloWorld",
     "_objFlags": 0,
     "_native": "",
-    "scene": { "__id__": 1 }
+    "scene": {
+      "__id__": 1
+    }
   },
   {
     "__type__": "cc.Scene",
@@ -15,6 +17,6 @@
     "_active": true,
     "_components": [],
     "_prefab": null,
-    "_id": ""
+    "_id": "c0161e90-fd06-49c2-bab0-1307a41e18c3"
   }
 ]

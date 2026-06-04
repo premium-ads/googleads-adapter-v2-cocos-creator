@@ -3,7 +3,7 @@
   keys into the generated Info.plist at build time.
 -->
 <key>GADApplicationIdentifier</key>
-<string>&lt;your admob app id&gt;</string>
+<string>ca-app-pub-2142338037257831~5294453424</string>
 <key>NSUserTrackingUsageDescription</key>
 <string>This identifier will be used to deliver personalized ads to you.</string>
 <key>SKAdNetworkItems</key>

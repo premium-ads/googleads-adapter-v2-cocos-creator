@@ -16,20 +16,20 @@ export class HelloWorld extends Component {
     // TODO: replace with your own AdMob ad unit IDs before shipping.
     private static readonly UNITS = {
         android: {
-            banner:    '<your admob ad unit>',
-            inter:     '<your admob ad unit>',
-            rewarded:  '<your admob ad unit>',
-            rwInter:   '<your admob ad unit>',
-            appOpen:   '<your admob ad unit>',
-            native:    '<your admob ad unit>',
+            banner:    'ca-app-pub-2142338037257831/5013815038',
+            inter:     'ca-app-pub-2142338037257831/1616542060',
+            rewarded:  'ca-app-pub-2142338037257831/6768646189',
+            rwInter:   'ca-app-pub-2142338037257831/9846792399',
+            appOpen:   'ca-app-pub-2142338037257831/3283026116',
+            native:    'ca-app-pub-2142338037257831/3433902069',
         },
         ios: {
-            banner:    '<your admob ad unit>',
-            inter:     '<your admob ad unit>',
-            rewarded:  '<your admob ad unit>',
-            rwInter:   '<your admob ad unit>',
-            appOpen:   '<your admob ad unit>',
-            native:    '<your admob ad unit>',
+            banner:    'ca-app-pub-2142338037257831/9570123244',
+            inter:     'ca-app-pub-2142338037257831/6023454425',
+            rewarded:  'ca-app-pub-2142338037257831/6021446818',
+            rwInter:   'ca-app-pub-2142338037257831/9954603603',
+            appOpen:   'ca-app-pub-2142338037257831/8291341024',
+            native:    'ca-app-pub-2142338037257831/7142455786',
         },
     };
 

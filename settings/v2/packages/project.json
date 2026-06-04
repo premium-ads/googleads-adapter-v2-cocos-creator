@@ -10,5 +10,11 @@
   },
   "physics": {
     "useBuiltIn2D": true
+  },
+  "__version__": "1.0.6",
+  "fbx": {
+    "legacyFbxImporter": {
+      "visible": true
+    }
   }
 }
